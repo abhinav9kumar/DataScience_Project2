@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="California Housing EDA & Feature Engineering Pipeline — Automated 8-stage data preprocessing with interactive Streamlit dashboard." />
+  <title>California Housing — EDA Pipeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>California Housing</h1>
+      <p class="subtitle">EDA & Feature Engineering Pipeline</p>
+      <p class="tagline">Automated 8-stage data preprocessing with interactive Streamlit dashboard</p>
+      <div class="cta-group">
+        <a href="https://github.com/YOUR_USERNAME/DataScience_Project1" class="btn btn-primary">View on GitHub</a>
+        <a href="#pipeline" class="btn btn-outline">Explore Pipeline</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overview -->
+  <section id="overview" class="section">
+    <div class="container">
+      <h2>Project Overview</h2>
+      <p>
+        This project transforms the raw California Housing dataset (20,640 samples) into a clean,
+        validated, ML-ready dataset through 8 automated stages. Every preprocessing decision —
+        imputation method, outlier treatment, encoding strategy, scaling algorithm — is
+        <strong>rule-based, config-driven, and fully documented</strong>.
+      </p>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">20,640</div>
+          <div class="stat-label">Samples</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">8</div>
+          <div class="stat-label">Pipeline Stages</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">15+</div>
+          <div class="stat-label">Features</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">19+</div>
+          <div class="stat-label">Visualisations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pipeline -->
+  <section id="pipeline" class="section section-dark">
+    <div class="container">
+      <h2>Pipeline Workflow</h2>
+      <div class="pipeline-grid">
+        <div class="pipeline-card">
+          <div class="stage-num">1</div>
+          <h3>EDA</h3>
+          <p>Dataset overview, distributions, correlations, statistical summaries</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">2</div>
+          <h3>Missing Values</h3>
+          <p>3-tier strategy: Drop rows, Median/Mode, KNNImputer</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">3</div>
+          <h3>Outliers</h3>
+          <p>IQR + Z-Score detection, Winsorization treatment</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">4</div>
+          <h3>Feature Engineering</h3>
+          <p>5 new features: ratios, log transforms, ordinal bins</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">5</div>
+          <h3>Encoding</h3>
+          <p>One-Hot (nominal) + Label (ordinal) encoding</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">6</div>
+          <h3>Multicollinearity</h3>
+          <p>Drop features with |correlation| > 0.80</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">7</div>
+          <h3>Scaling</h3>
+          <p>StandardScaler vs MinMaxScaler based on skewness</p>
+        </div>
+        <div class="pipeline-card">
+          <div class="stage-num">8</div>
+          <h3>Validation</h3>
+          <p>7 automated quality checks — ML readiness confirmed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2>Key Features</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <h3>Interactive Dashboard</h3>
+          <p>Streamlit UI with live sidebar controls for every pipeline parameter. Adjust thresholds and see results update instantly.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Config-Driven</h3>
+          <p>All thresholds live in config.yaml — adapt the pipeline to any dataset by changing one file.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Auto-Generated Reports</h3>
+          <p>Markdown + CSV reports at every stage document every decision with rationale.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Modular Architecture</h3>
+          <p>Each stage is an independent Python module — testable, reusable, and maintainable.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Dual Interface</h3>
+          <p>Interactive Streamlit dashboard for exploration + headless CLI for automation and CI/CD.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Dark-Themed Plotly Charts</h3>
+          <p>15+ interactive visualisations with consistent dark aesthetic across all stages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="tech" class="section section-dark">
+    <div class="container">
+      <h2>Technology Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-item"><strong>Python 3.11+</strong><br/>Core language</div>
+        <div class="tech-item"><strong>Streamlit</strong><br/>Dashboard UI</div>
+        <div class="tech-item"><strong>Plotly</strong><br/>Interactive charts</div>
+        <div class="tech-item"><strong>scikit-learn</strong><br/>ML preprocessing</div>
+        <div class="tech-item"><strong>pandas</strong><br/>Data manipulation</div>
+        <div class="tech-item"><strong>NumPy</strong><br/>Numerical computing</div>
+        <div class="tech-item"><strong>SciPy</strong><br/>Statistical analysis</div>
+        <div class="tech-item"><strong>PyYAML</strong><br/>Configuration</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author -->
+  <section id="author" class="section">
+    <div class="container">
+      <h2>Author</h2>
+      <p>Built as a portfolio project for Data Science internship evaluation.</p>
+      <div class="author-links">
+        <a href="https://github.com/YOUR_USERNAME" class="btn btn-outline">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR_PROFILE" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>California Housing — EDA Pipeline &middot; MIT License</p>
+    </div>
+  </footer>
+
+</body>
+</html>

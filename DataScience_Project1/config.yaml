@@ -1,0 +1,38 @@
+# ============================================================
+# DataScience_Project1 – Pipeline Configuration
+# ============================================================
+
+project:
+  name: "Data Science Project 1 – Advanced EDA & Feature Engineering"
+  version: "1.0.0"
+  author: "Senior Data Scientist"
+  dataset: "California Housing (with synthetic noise)"
+
+paths:
+  raw_data: "data/raw/housing_raw.csv"
+  processed_data: "data/processed/"
+  plots: "outputs/plots/"
+  reports: "outputs/reports/"
+  final_dataset: "outputs/final_dataset/"
+  notebook: "notebooks/"
+
+missing_values:
+  low_threshold: 0.05        # < 5%  → drop rows
+  high_threshold: 0.20       # > 20% → KNNImputer
+  knn_neighbors: 5
+
+outliers:
+  iqr_multiplier: 1.5
+  zscore_threshold: 3.0
+
+multicollinearity:
+  correlation_threshold: 0.80
+  target_column: "median_house_value"
+
+scaling:
+  skewness_threshold: 0.5    # |skew| > 0.5 → MinMaxScaler, else StandardScaler
+
+random_seed: 42
+log_level: "INFO"
+figure_dpi: 150
+figure_format: "png"
